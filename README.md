@@ -15,3 +15,7 @@ Neovim configuration heavily based on [neovim-from-scratch](https://github.com/j
 git clone https://github.com/Lemuller04/neovim-dotfiles.git ~/.config/nvim
 nvim
 ```
+
+## Note
+
+I got a buch of errors when opening neovim for the first time after cloning this repo. I just kept opening and closing it and after a few times the errors where gone
