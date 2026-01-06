@@ -12,6 +12,6 @@ Neovim configuration heavily based on [neovim-from-scratch](https://github.com/j
 ## Instalation
 
 ```bash
-git clone git@github.com:Lemuller04/neovim-dotfiles.git ~/.config/nvim
+git clone https://github.com/Lemuller04/neovim-dotfiles.git ~/.config/nvim
 nvim
 ```
